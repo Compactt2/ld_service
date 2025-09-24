@@ -1,0 +1,134 @@
+/* --- Configurações Gerais e Reset --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #f4f7f6; /* Um cinza claro e suave para o fundo */
+  color: #333;
+  margin: 0;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* --- Container do Logo --- */
+#logo-container {
+  display: flex;
+  justify-content: left;
+  height: 70px;
+  width: 100%;
+  position: fixed;
+  background-color: rgba(56, 0, 84, 0.9);
+  padding-top: 15px;
+  padding-bottom: 9px;
+  padding-left: 35px;
+}
+
+#logo {
+  max-width: 350px; /* Ajuste o tamanho máximo do seu logo */
+  height: auto;
+}
+
+#caixa_tit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(90deg, #660099, #eb3c7d);
+  width: 100%;
+  height: 250px;
+}
+/* --- Títulos e Subtítulos --- */
+#titulo {
+  color: #ffffff; /* Um tom de azul corporativo */
+  font-size: 2.5rem; /* Tamanho de fonte maior para o título principal */
+  font-weight: 800; /* Fonte mais "bold" para destaque */
+  line-height: 1.2;
+  max-width: 60%;
+  padding-bottom: 5px;
+  padding-top: 60px;
+}
+
+#subtitulo {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  padding-top: 1rem;
+}
+
+#subtitulo h2 {
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* --- Seção dos Relatórios --- */
+.relatorio-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+  width: 100%;
+  max-width: 600px;
+  box-sizing: border-box;
+}
+
+.titulo_rel {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #380054;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.link_rel {
+  display: inline-block;
+  background: linear-gradient(90deg, #660099, #eb3c7d);
+  color: #ffffff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-bottom: 15px;
+}
+
+.link_rel:hover {
+  background: linear-gradient(90deg, #380054, #660099);
+  transform: translateY(-2px); /* Efeito de "levantar" o botão */
+}
+
+.legenda_rel {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #777;
+  font-weight: 400;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+#linhazinha {
+  border: 0;
+  height: 1px;
+  background: #d1cfcf;
+  margin: 30px 0;
+}
+#grande_espaco {
+  height: 250px;
+  width: 100%;
+  background: linear-gradient(90deg, #660099, #eb3c7d);
+}
+#logo_rodape {
+  max-width: 200px;
+  height: auto;
+  padding-top: 40px;
+}
